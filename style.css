@@ -1,0 +1,122 @@
+/* ESTILOS GERAIS */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    background-color: #f8fafc;
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    color: #334155;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.hero h1 { font-family: 'Poppins'; font-size: 64px; margin: 0; }
+.divider { width: 60px; height: 4px; background: #93c5fd; margin: 30px 0; }
+.btn-start {
+    padding: 16px 40px;
+    background: white;
+    color: #1e3a8a;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.btn-start:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+/* DASHBOARD */
+.slide-container { padding: 60px 40px; max-width: 1400px; margin: 0 auto; }
+.header-section { margin-bottom: 40px; border-left: 6px solid #2563eb; padding-left: 20px; }
+.main-title { font-family: 'Poppins'; font-size: 42px; margin: 0; color: #1e3a8a; }
+
+/* KPIs */
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-bottom: 50px; }
+.kpi-card { background: white; padding: 30px; border-radius: 16px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+.kpi-value { font-size: 40px; font-weight: 700; color: #0f172a; display: block; }
+.kpi-label { font-size: 13px; font-weight: 700; color: #64748b; text-transform: uppercase; }
+.kpi-icon-box { width: 55px; height: 55px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; }
+.blue-1 { background: #1e40af; } .blue-2 { background: #3b82f6; } .blue-3 { background: #2563eb; }
+
+/* GRÁFICOS */
+.dashboard-row { display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px; margin-bottom: 50px; }
+.chart-container { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); position: relative; }
+.chart-title { font-family: 'Poppins'; font-size: 20px; margin-bottom: 30px; color: #1e293b; }
+
+/* BARRAS */
+.bar-chart { display: flex; flex-direction: column; gap: 20px; }
+.bar-row { display: flex; align-items: center; gap: 15px; }
+.bar-label { flex: 0 0 190px; font-size: 11px; text-align: right; color: #64748b; font-weight: 600; }
+.bar-bg { flex: 1; height: 26px; background: #f1f5f9; border-radius: 6px; overflow: hidden; }
+
+.bar-fill { 
+    height: 100%; 
+    background: #1e3a8a; 
+    opacity: 1; 
+    transition: width 1.5s ease-out; 
+}
+.bar-qty { font-weight: 700; color: #1e3a8a; width: 35px; text-align: right; font-size: 14px; }
+
+/* DONUT CHART (PIZZA) */
+/* Atualizado para refletir os 4 tipos principais conforme a imagem */
+.pie-chart-mock { 
+    width: 240px; 
+    height: 240px; 
+    border-radius: 50%; 
+    margin: 0 auto; 
+    background: conic-gradient(
+        #1e3a8a 0% 48%,      /* E-MAIL */
+        #2563eb 48% 62%,    /* COMP. ARQUIVOS */
+        #3b82f6 62% 74%,    /* WIFI */
+        #93c5fd 74% 84%,    /* SOFTWARE */
+        #cbd5e1 84% 100%    /* OUTROS */
+    );
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Efeito Donut (Centro Branco) */
+.pie-chart-mock::after {
+    content: "Volume Principal\A E-MAIL";
+    white-space: pre;
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e3a8a;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+
+.pie-legend { margin-top: 30px; display: grid; grid-template-columns: 1fr; gap: 10px; }
+.legend-item { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; color: #475569; }
+.legend-item i { font-size: 14px; }
+
+/* Cores da Legenda */
+.color-email { color: #1e3a8a; }
+.color-arquivos { color: #2563eb; }
+.color-wifi { color: #3b82f6; }
+.color-software { color: #93c5fd; }
+
+/* TABELA */
+.table-section { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; padding: 15px; border-bottom: 2px solid #f1f5f9; color: #64748b; font-size: 12px; text-transform: uppercase; }
+td { padding: 15px; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+.qty-badge { background: #eff6ff; color: #1e40af; padding: 6px 14px; border-radius: 8px; font-weight: 700; }
+.text-right { text-align: right; }

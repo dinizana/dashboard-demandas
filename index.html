@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demandas PLC - Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="hero">
+        <h1>VIP SUPORTE</h1>
+        <p>Sistema de Gestão e Monitorização de Solicitações</p>
+        <div class="divider"></div>
+        <a href="#dashboard" class="btn-start">Acesse o Painel</a>
+        <i class="fa-solid fa-chevron-down scroll-indicator"></i>
+    </section>
+
+    <div class="slide-container" id="dashboard">
+        
+        <div class="header-section">
+            <h2 class="main-title">Painel de Demandas</h2>
+            <div class="subtitle">Análise detalhada por categoria e volume</div>
+        </div>
+
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-content">
+                    <span class="kpi-label">Total de Solicitações</span>
+                    <span class="kpi-value">805</span>
+                </div>
+                <div class="kpi-icon-box blue-1"><i class="fa-solid fa-chart-line"></i></div>
+            </div>
+            
+            <div class="kpi-card">
+                <div class="kpi-content">
+                    <span class="kpi-label">Categorias Ativas</span>
+                    <span class="kpi-value">10</span>
+                </div>
+                <div class="kpi-icon-box blue-2"><i class="fa-solid fa-tags"></i></div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-content">
+                    <span class="kpi-label">Líder de Volume</span>
+                    <span class="kpi-value">144</span>
+                </div>
+                <div class="kpi-icon-box blue-3"><i class="fa-solid fa-envelope"></i></div>
+            </div>
+        </div>
+
+        <div class="dashboard-row">
+            <div class="chart-container">
+                <h3 class="chart-title">Top 5 Solicitações</h3>
+                <div class="bar-chart">
+                    <!-- Adicionamos style="width: XX%" para as barras já carregarem preenchidas -->
+                    <div class="bar-row">
+                        <div class="bar-label">E-MAIL > Direcionar e-mail</div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 100%;"></div></div>
+                        <div class="bar-qty">144</div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-label">E-MAIL > Resposta automática</div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+                        <div class="bar-qty">130</div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-label">COMP. ARQUIVOS > Migração</div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 79%;"></div></div>
+                        <div class="bar-qty">114</div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-label">WIFI > Remoção de SSID</div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 77%;"></div></div>
+                        <div class="bar-qty">112</div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-label">E-MAIL > Add/Rem e-mail Grupo</div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 48%;"></div></div>
+                        <div class="bar-qty">69</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3 class="chart-title">Distribuição Geral</h3>
+                <div class="pie-wrapper">
+                    <div class="pie-chart-mock"></div>
+                    <div class="pie-legend">
+                        <div class="legend-item">
+                            <span><i class="fa-solid fa-circle color-1"></i> E-MAIL (48%)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span><i class="fa-solid fa-circle color-2"></i> OUTROS (52%)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <h3 class="chart-title">Todas as Solicitações</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Categoria Detalhada</th>
+                            <th>Tipo</th>
+                            <th class="text-right">Quantidade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>E-MAIL > Direcionar e-mail</td><td>E-MAIL</td><td class="text-right"><span class="qty-badge">144</span></td></tr>
+                        <tr><td>E-MAIL > Resposta automática</td><td>E-MAIL</td><td class="text-right"><span class="qty-badge">130</span></td></tr>
+                        <tr><td>COMPARTILHAMENTO DE ARQUIVOS > Migração de Dados</td><td>COMP. ARQUIVOS</td><td class="text-right"><span class="qty-badge">114</span></td></tr>
+                        <tr><td>WIFI > Remoção de SSID</td><td>WIFI</td><td class="text-right"><span class="qty-badge">112</span></td></tr>
+                        <tr><td>E-MAIL > Adicionar ou remover e-mail de Grupo</td><td>E-MAIL</td><td class="text-right"><span class="qty-badge">69</span></td></tr>
+                        <tr><td>SOFTWARE > Configuração de Software</td><td>SOFTWARE</td><td class="text-right"><span class="qty-badge">63</span></td></tr>
+                        <tr><td>PROVISIONAMENTO DE USUÁRIO > Bloquear acesso</td><td>PROV. USUÁRIO</td><td class="text-right"><span class="qty-badge">47</span></td></tr>
+                        <tr><td>E-MAIL (IM) > Limite de espaço em 90%</td><td>E-MAIL</td><td class="text-right"><span class="qty-badge">42</span></td></tr>
+                        <tr><td>SOFTWARE > Erro de Software</td><td>SOFTWARE</td><td class="text-right"><span class="qty-badge">42</span></td></tr>
+                        <tr><td>ESTAÇÃO DE TRABALHO (OP) > Validação uso de recursos</td><td>ESTAÇÃO</td><td class="text-right"><span class="qty-badge">42</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
