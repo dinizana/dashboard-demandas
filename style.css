@@ -120,3 +120,41 @@ th { text-align: left; padding: 15px; border-bottom: 2px solid #f1f5f9; color: #
 td { padding: 15px; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
 .qty-badge { background: #eff6ff; color: #1e40af; padding: 6px 14px; border-radius: 8px; font-weight: 700; }
 .text-right { text-align: right; }
+
+
+/* SOLUÇÕES ESTRATÉGICAS */
+
+.solutions-section {
+    margin-top: 50px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.solution-card {
+    padding: 20px;
+    border-left: 4px solid #2563eb;
+    background: #f8fafc;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.solution-card:hover {
+    transform: translateX(5px);
+    background: #eff6ff;
+}
+
+.solution-card h4 {
+    margin: 0 0 8px 0;
+    font-family: 'Poppins';
+    font-size: 15px;
+    color: #1e3a8a;
+}
+
+.solution-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #475569;
+}
